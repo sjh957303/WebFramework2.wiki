@@ -1,5 +1,5 @@
 1) 
-<td> <a href="<c:url value="/viewProduct/${product.id}" />"> <i class ="fa fa-info-circle"></i></a> }
+"<td> <a href="<c:url value="/viewProduct/${product.id}" />"> <i class ="fa fa-info-circle"></i></a> }"
 을 추가하여 표 옆에 info 버튼을 생성
 
 2)
